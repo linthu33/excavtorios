@@ -1,0 +1,34 @@
+{
+    "machines": [
+        {
+            "id": "m1",
+            "name": "Doosan 8 Ton - 01"
+        },
+        {
+            "id": "m2",
+            "name": "CAT 320 - 02"
+        },
+        {
+            "id": "m3",
+            "name": "Hitachi 200 - 03"
+        }
+    ],
+    "customers": [
+        "U Mya",
+        "Daw Hla",
+        "Project A",
+        "City Mart Construction"
+    ],
+    "job_types": [
+        "မြေတူး",
+        "ကျောက်သယ်",
+        "မြေဖို့",
+        "လမ်းဖောက်"
+    ],
+    "expense_types": [
+        "ဆီဖိုး",
+        "အပိုပစ္စည်း",
+        "ပြင်ဆင်စရိတ်",
+        "အခြား"
+    ]
+}
